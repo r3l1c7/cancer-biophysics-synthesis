@@ -1,0 +1,63 @@
+# Python caches & environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Internal working drafts & synthesis scratch notes (not part of final 3-paper release)
+mic_drop_battle_plan.md
+manuscript_v2_post_smt_biophysics.md
+post_smt_biophysical_synthesis.md
+data_strike/EMPIRICAL_STRIKE_REPORT.md
+data_strike/ANTI_EINSTELLUNG_HITS_REPORT.md
+data_strike/probe_*.py
+data_strike/explore_*.py
+data_strike/inspect_*.py
+
+# Third-party raw public datasets (reproducible via download_*.py scripts & SHA-256 manifests)
+data_strike/**/*.csv
+data_strike/**/*.csv.gz
+data_strike/**/*.tsv
+data_strike/**/*.txt
+data_strike/**/*.txt.gz
+data_strike/**/*.gz
+data_strike/**/*.zip
+data_strike/**/*.tar
+data_strike/**/*.xlsx
+data_strike/**/*.rda
+data_strike/**/*.rds
+data_strike/**/*.html
+data_strike/**/*.xena
+data_strike/**/*.donor
+data_strike/**/*.probemap
+data_strike/pcawg/20170119_final_consensus_copynumber_donor
+data_strike/pcawg/consensus.20170217.purity.ploidy_donor
+data_strike/pcawg/donor_wgs_exclusion_white_gray
+data_strike/pcawg/pcawg_donor_clinical_August2016_v9
+data_strike/pcawg/pcawg_specimen_histology_August2016_v9
+data_strike/pcawg/pcawg_specimen_histology_August2016_v9_donor
+data_strike/pcawg/project_code_sp
+data_strike/pcawg/sp_specimen_type
+data_strike/pcawg/survival_donor
+data_strike/mosaicism/lawson2020_bladder/
+data_strike/mosaicism/martincorena2015_skin/
+data_strike/mosaicism/martincorena2018_esophagus/
+data_strike/mosaicism/sanger_pmc/
+data_strike/mosaicism/tcga_cbioportal/
+data_strike/mosaicism/ensembl_grch37_bladder_cds.json
+data_strike/mosaicism/ensembl_grch37_bladder_genes.json
+
+# Keep all scripts, SHA-256 download manifests, and verified JSON statistical outputs
+!data_strike/**/*.py
+!data_strike/**/download_manifest.json
+!data_strike/**/*results*.json
+!data_strike/**/*audit*.json
+
+# Exclude exploratory scratch probes after allow-list
+data_strike/probe_*.py
+data_strike/explore_*.py
+data_strike/inspect_*.py

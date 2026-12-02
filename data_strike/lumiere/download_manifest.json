@@ -1,0 +1,97 @@
+{
+  "downloaded_at_utc": "2026-12-02T05:56:15.510557+00:00",
+  "articles": {
+    "21195559": {
+      "description": "Demographics & Pathology (IDH1, MGMT, OS)",
+      "api_url": "https://api.figshare.com/v2/articles/21195559/files",
+      "files": [
+        {
+          "id": 37575637,
+          "name": "LUMIERE-Demographics_Pathology.csv",
+          "size_bytes": 5108,
+          "size_mb": 0.0051,
+          "expected_md5": "beafc3568a36844b8be9c607ab52094d",
+          "download_url": "https://ndownloader.figshare.com/files/37575637",
+          "api_download_url": "https://api.figshare.com/v2/file/download/37575637",
+          "api_url": "https://api.figshare.com/v2/articles/21195559/files",
+          "downloaded": true,
+          "used_url": "https://api.figshare.com/v2/file/download/37575637",
+          "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\lumiere\\21195559_LUMIERE-Demographics_Pathology.csv",
+          "actual_size_bytes": 5108,
+          "actual_md5": "beafc3568a36844b8be9c607ab52094d",
+          "md5_match": true,
+          "sha256": "126c4fafd47da2fbe36fd16d4e00fe83362a2767e4f92a0dfcf1be6f85451cfb"
+        }
+      ]
+    },
+    "21195556": {
+      "description": "Expert RANO Ratings",
+      "api_url": "https://api.figshare.com/v2/articles/21195556/files",
+      "files": [
+        {
+          "id": 38369741,
+          "name": "LUMIERE-ExpertRating-v202211.csv",
+          "size_bytes": 31133,
+          "size_mb": 0.0311,
+          "expected_md5": "3f196e118aa5390952ff8397aa3d25ed",
+          "download_url": "https://ndownloader.figshare.com/files/38369741",
+          "api_download_url": "https://api.figshare.com/v2/file/download/38369741",
+          "api_url": "https://api.figshare.com/v2/articles/21195556/files",
+          "downloaded": true,
+          "used_url": "https://api.figshare.com/v2/file/download/38369741",
+          "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\lumiere\\21195556_LUMIERE-ExpertRating-v202211.csv",
+          "actual_size_bytes": 31133,
+          "actual_md5": "3f196e118aa5390952ff8397aa3d25ed",
+          "md5_match": true,
+          "sha256": "2215db82453a3315d5b5f0e519849bd5079b25e6e4e555f3f7237cf77f7cd952"
+        }
+      ]
+    },
+    "21187033": {
+      "description": "Pyradiomics features (DeepBraTumIA)",
+      "api_url": "https://api.figshare.com/v2/articles/21187033/files",
+      "files": [
+        {
+          "id": 37681080,
+          "name": "LUMIERE-pyradiomics-deepbratumia-features.csv",
+          "size_bytes": 21835161,
+          "size_mb": 21.8352,
+          "expected_md5": "88f7cd5dc4ee749fd08e7f5262f81432",
+          "download_url": "https://ndownloader.figshare.com/files/37681080",
+          "api_download_url": "https://api.figshare.com/v2/file/download/37681080",
+          "api_url": "https://api.figshare.com/v2/articles/21187033/files",
+          "downloaded": true,
+          "used_url": "https://api.figshare.com/v2/file/download/37681080",
+          "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\lumiere\\21187033_LUMIERE-pyradiomics-deepbratumia-features.csv",
+          "actual_size_bytes": 21835161,
+          "actual_md5": "88f7cd5dc4ee749fd08e7f5262f81432",
+          "md5_match": true,
+          "sha256": "b196c1b0e40cd4477b1bcdb5f5966b4703d1894ac4c8153420fa48aef0a1507a"
+        }
+      ]
+    },
+    "21187030": {
+      "description": "Pyradiomics features (HD-GLIO-AUTO)",
+      "api_url": "https://api.figshare.com/v2/articles/21187030/files",
+      "files": [
+        {
+          "id": 37680966,
+          "name": "LUMIERE-pyradiomics-hdglioauto-features.csv",
+          "size_bytes": 13471846,
+          "size_mb": 13.4718,
+          "expected_md5": "6b08d03bb48f07c7ac881a40efa79a88",
+          "download_url": "https://ndownloader.figshare.com/files/37680966",
+          "api_download_url": "https://api.figshare.com/v2/file/download/37680966",
+          "api_url": "https://api.figshare.com/v2/articles/21187030/files",
+          "downloaded": true,
+          "used_url": "https://api.figshare.com/v2/file/download/37680966",
+          "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\lumiere\\21187030_LUMIERE-pyradiomics-hdglioauto-features.csv",
+          "actual_size_bytes": 13471846,
+          "actual_md5": "6b08d03bb48f07c7ac881a40efa79a88",
+          "md5_match": true,
+          "sha256": "1f3d082d6952db94ecfd2baa546fdfe3203ae441cdef2e74a9a7371e8d0e1b72"
+        }
+      ]
+    }
+  }
+}

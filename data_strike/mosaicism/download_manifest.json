@@ -1,0 +1,116 @@
+[
+  {
+    "url": "https://zenodo.org/api/records/3966023/files/im3sanger/Lawson_etal_2020_somatic_mutations_bladder-v1.0.0.zip/content",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\Lawson_etal_2020_somatic_mutations_bladder-v1.0.0.zip",
+    "bytes": 8128275,
+    "sha256": "250bacdc8e62891781992b3763e11391f6068fe5cd43c5791eabd6ae1ca59720"
+  },
+  {
+    "url": "https://pcawg.xenahubs.net/download/pcawg_specimen_histology_August2016_v9_donor",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\pcawg\\pcawg_specimen_histology_August2016_v9_donor.tsv",
+    "bytes": 406165,
+    "sha256": "cf7e8296f07fe4d93ceaba6d2d82b1cb77de647244260db54845f960d8b7b6e2"
+  },
+  {
+    "url": "https://pcawg.xenahubs.net/download/October_2016_whitelist_2583.snv_mnv_indel.maf.coding.xena",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\pcawg\\October_2016_whitelist_2583.snv_mnv_indel.maf.coding.xena.tsv",
+    "bytes": 19659281,
+    "sha256": "36cbceac313faf95fd595ecc70030f0bee83e04bd9a05976ff9f6c012979533d"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/im3sanger/Lawson_etal_2020_somatic_mutations_bladder/master/bld_exometgs_subsindels_combined.tsv",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\lawson2020_bladder\\im3sanger-Lawson_etal_2020_somatic_mutations_bladder-8f1260a\\bld_exometgs_subsindels_combined.tsv",
+    "bytes": 2265622,
+    "sha256": "8c213918dc7fec1c6bf5c3efd7e3e18a408546fd8056ea493f08e7fec2c73227"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/marcjwilliams1/dnds-clonesize/master/data/oesophagus/esophagus.csv",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\martincorena2018_esophagus\\esophagus.csv",
+    "bytes": 692407,
+    "sha256": "cccaf07873952d9a63a46fe746565f3f195dbb3dc0fbe72a161563df5d922e76"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/marcjwilliams1/dnds-clonesize/master/data/oesophagus/donorinfo.csv",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\martincorena2018_esophagus\\donorinfo.csv",
+    "bytes": 1095,
+    "sha256": "d80daac535cdad7046bc7a94795a653ce637ae7b150557e1ef77a9369ca8c238"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/marcjwilliams1/dnds-clonesize/master/data/oesophagus/patient_info.xlsx",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\martincorena2018_esophagus\\patient_info.xlsx",
+    "bytes": 9838,
+    "sha256": "e1d3e3c9d9aa9b2d3ded286123d1f474dedb1a07f94b7a06ce7dc8d393969d28"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/marcjwilliams1/dnds-clonesize/master/data/skin/skin_mutation.csv",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\martincorena2015_skin\\skin_mutation.csv",
+    "bytes": 314783,
+    "sha256": "ab5100ca7d500c0787a7692f2a653e0e0886025867ecebaf4593ec39e1c8284f"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/marcjwilliams1/dnds-clonesize/master/data/skin/donorinfo.csv",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\martincorena2015_skin\\donorinfo.csv",
+    "bytes": 145,
+    "sha256": "7b955c149e1b40e536ee21977f73b67d47a60d8f7eb5470e83fd746cfd5de348"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/sample-lists/blca_tcga_pan_can_atlas_2018_sequenced",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\blca_tcga_pan_can_atlas_2018_sequenced_samples.json",
+    "bytes": 10146,
+    "sha256": "3006347151e11d2c31396fe6816651cbe1f5e9dd3e35dec6e9b6d1c17884ed72"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/studies/blca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=SAMPLE&projection=SUMMARY",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\blca_tcga_pan_can_atlas_2018_clinical_sample.json",
+    "bytes": 2596735,
+    "sha256": "29c396e17d972fa2d95af69978bceffb4d1b1d44b54966723d0483eca7fa5640"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/studies/blca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&projection=SUMMARY",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\blca_tcga_pan_can_atlas_2018_clinical_patient.json",
+    "bytes": 3425798,
+    "sha256": "1b81182d6fa00446357a099aac6c9d0d743b6df629966e5be33d8623b57bfa90"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/molecular-profiles/blca_tcga_pan_can_atlas_2018_mutations/mutations/fetch?projection=DETAILED",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\blca_tcga_pan_can_atlas_2018_mutations_panel.json",
+    "bytes": 2799789,
+    "sha256": "fde0cc4007f4de7111724f0a33613b3db773707b727249ee3357f99d50584f42"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/sample-lists/esca_tcga_pan_can_atlas_2018_sequenced",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\esca_tcga_pan_can_atlas_2018_sequenced_samples.json",
+    "bytes": 4674,
+    "sha256": "f3bc6e6c3c16ab4822275d9e42225e39e7425f73bac296b835d7a3302c5777f2"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/studies/esca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=SAMPLE&projection=SUMMARY",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\esca_tcga_pan_can_atlas_2018_clinical_sample.json",
+    "bytes": 1141175,
+    "sha256": "9bfa2bb564b99f829c303b4b3aa8777b33e652febeed499ca863e7322e9efc8a"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/studies/esca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=PATIENT&projection=SUMMARY",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\esca_tcga_pan_can_atlas_2018_clinical_patient.json",
+    "bytes": 1371683,
+    "sha256": "65501d0962ff2a7d5b2649103e1b72b23f87b3141fe8b5596c129b6df31eab90"
+  },
+  {
+    "url": "https://www.cbioportal.org/api/molecular-profiles/esca_tcga_pan_can_atlas_2018_mutations/mutations/fetch?projection=DETAILED",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\tcga_cbioportal\\esca_tcga_pan_can_atlas_2018_mutations_panel.json",
+    "bytes": 640442,
+    "sha256": "5f7d13ff2e92a106e4bcd1142ce410818e414593652ea80520390044e3483280"
+  },
+  {
+    "url": "https://grch37.rest.ensembl.org/lookup/symbol/homo_sapiens",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\ensembl_grch37_bladder_genes.json",
+    "bytes": 21807,
+    "sha256": "85be22661a53b13d4eb0b0c55214cd7d5ada17c458b21adc4d4eacfe807a2153"
+  },
+  {
+    "url": "https://grch37.rest.ensembl.org/lookup/symbol/homo_sapiens?expand=1",
+    "path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\mosaicism\\ensembl_grch37_bladder_cds.json",
+    "bytes": 942727,
+    "sha256": "82c7a00d103f684e383d4281f1a3ed002971f66d621111a232b40963ff7e91ea"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "title": "Multi-Scale Biophysical Oncology: Continuum Organelle Transport, Morphogenetic Attractor Geometry, and Clinical Volumetric Conservation",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Three-paper reproducible biophysical oncology synthesis and verification suite covering: (1) exact cylindrical Bessel-function Brinkman-Stokes Hydrodynamic No-Go constraints, 1D three-state BVP organelle ratcheting, and dual-regime hypoxic reverse-SDH/rhodoquinone redox thermodynamics audited against DepMap 24Q4, CCLE, and PRISM 24Q2; (2) Coupled Non-Equilibrium Morphogenetic Attractor Theory (CNMAT) audited against normal human mosaicism (2,715 biopsies), PCAWG whole genomes (2,567 tumors), 10x Xenium breast carcinoma spatial geometry (286,532 cells across 2 serial sections), and cross-species Polycomb models (GSE222193, GSE124839); and (3) Conservation Law III macroscopic clinical volumetric accounting audited on the LUMIERE longitudinal glioblastoma MRI cohort (91 patients, 599 scans) with pre-registered wet-lab and clinical mass-balance protocols.",
+  "creators": [
+    {
+      "name": "r3l1c"
+    }
+  ],
+  "keywords": [
+    "cancer biophysics",
+    "tunneling nanotubes",
+    "Brinkman-Stokes hydrodynamics",
+    "mitochondrial transfer",
+    "reverse succinate dehydrogenase",
+    "rhodoquinone",
+    "morphogenetic attractors",
+    "somatic mosaicism",
+    "PCAWG",
+    "spatial transcriptomics",
+    "LUMIERE glioblastoma",
+    "volumetric conservation"
+  ],
+  "license": "cc-zero",
+  "access_right": "open"
+}

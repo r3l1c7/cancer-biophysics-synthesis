@@ -1,0 +1,136 @@
+{
+  "files": {
+    "rep1_cells": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep1/Xenium_FFPE_Human_Breast_Cancer_Rep1_cells.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep1_cells.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 7930261,
+      "sha256": "8fc6f2b4c000c42ca97a1bb904a8d7608b33fa69ff86b1be0291016acbc2649c"
+    },
+    "rep1_cell_boundaries": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep1/Xenium_FFPE_Human_Breast_Cancer_Rep1_cell_boundaries.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep1_cell_boundaries.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 21394038,
+      "sha256": "25893af128afa9e429d343d4bdcef9b832ad843bece3bf22cebefe3d307105b6"
+    },
+    "rep1_nucleus_boundaries": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep1/Xenium_FFPE_Human_Breast_Cancer_Rep1_nucleus_boundaries.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep1_nucleus_boundaries.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 20694769,
+      "sha256": "568fc57622e5385a846e4a42d586bf8f9eaaefe9be79d88a3319766143acfbce"
+    },
+    "annotations_xlsx": {
+      "url": "https://cdn.10xgenomics.com/raw/upload/v1695234604/Xenium%20Preview%20Data/Cell_Barcode_Type_Matrices.xlsx",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Cell_Barcode_Type_Matrices.xlsx",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 9409803,
+      "sha256": "f70003c8bc7fe0bbc5b5b5b5cbe051719843d51de4cb7ab15fa893039c549c25"
+    },
+    "rep2_cells": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep2/Xenium_FFPE_Human_Breast_Cancer_Rep2_cells.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep2_cells.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 5643887,
+      "sha256": "0b35c9c1afc1da17fd862d84a94f1f741e1e7d79e11ddca3871f0c98bf32f102"
+    },
+    "rep2_cell_boundaries": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep2/Xenium_FFPE_Human_Breast_Cancer_Rep2_cell_boundaries.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep2_cell_boundaries.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 15237204,
+      "sha256": "9328cb90300f70cf309cd3cf52263982ff8f7900162683d93cd86a0411dbbfb5"
+    },
+    "rep2_nucleus_boundaries": {
+      "url": "https://cf.10xgenomics.com/samples/xenium/1.0.1/Xenium_FFPE_Human_Breast_Cancer_Rep2/Xenium_FFPE_Human_Breast_Cancer_Rep2_nucleus_boundaries.csv.gz",
+      "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\xenium\\Xenium_FFPE_Human_Breast_Cancer_Rep2_nucleus_boundaries.csv.gz",
+      "status": 200,
+      "downloaded": true,
+      "size_bytes": 14686429,
+      "sha256": "8ab118bd94242fd3c0afe5be8d241b4b23487dca61f16ca775d0be9893aec2ac"
+    }
+  },
+  "excel_sheets": {
+    "scFFPE-Seq": {
+      "columns": [
+        "Barcode",
+        "Annotation"
+      ]
+    },
+    "Visium": {
+      "columns": [
+        "Barcode",
+        "Cluster",
+        "Annotation"
+      ]
+    },
+    "Xenium R1 Fig 3 (unsupervised)": {
+      "columns": [
+        "Barcode",
+        "ident"
+      ]
+    },
+    "Xenium R1 Fig1-5 (supervised)": {
+      "columns": [
+        "Barcode",
+        "Cluster"
+      ]
+    },
+    "Xenium R2 Fig1-5 (supervised)": {
+      "columns": [
+        "Barcode",
+        "Cluster"
+      ]
+    },
+    "Xenium Fig 6 (unsupervised)": {
+      "columns": [
+        "Barcode",
+        "Cluster"
+      ]
+    }
+  },
+  "audit": {
+    "Rep1": {
+      "n_cells": 167780,
+      "n_annot": 167780,
+      "n_matched": 167780,
+      "n_unmatched_cells": 0,
+      "n_unmatched_annot": 0,
+      "n_interior_voronoi": 147378,
+      "polygon_audit": {
+        "seg_nverts_med": 13.0,
+        "seg_nverts_max": 13,
+        "seg_closed_frac": 1.0,
+        "seg_area_rel_err_med": 0.031571315208336115,
+        "seg_area_rel_err_q95": 0.06370237111371908,
+        "nuc_area_rel_err_med": 0.06995922171836719,
+        "nuc_area_rel_err_q95": 0.12634206428885517
+      }
+    },
+    "Rep2": {
+      "n_cells": 118752,
+      "n_annot": 118752,
+      "n_matched": 118752,
+      "n_unmatched_cells": 0,
+      "n_unmatched_annot": 0,
+      "n_interior_voronoi": 98084,
+      "polygon_audit": {
+        "seg_nverts_med": 13.0,
+        "seg_nverts_max": 13,
+        "seg_closed_frac": 1.0,
+        "seg_area_rel_err_med": 0.03146676256046705,
+        "seg_area_rel_err_q95": 0.06377416510533628,
+        "nuc_area_rel_err_med": 0.07142611734719358,
+        "nuc_area_rel_err_q95": 0.12809790957057207
+      }
+    },
+    "cluster_alignment_note": "Anatomical spatial coordinates and Myoepi_KRT15+ distance prove Rep1 DCIS_1 (x_med=6679 um, d_krt15=46.2 um) corresponds to Rep2 DCIS_2 (x_med=6775 um, d_krt15=41.5 um) [DCIS_Intact], while Rep1 DCIS_2 corresponds to Rep2 DCIS_1 [DCIS_Transitional]."
+  }
+}

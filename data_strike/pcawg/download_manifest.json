@@ -1,0 +1,142 @@
+{
+  "generated_utc": "2026-12-02T06:33:10.906973+00:00",
+  "hub": "https://pcawg.xenahubs.net",
+  "files": [
+    {
+      "filename": "pcawg_donor_clinical_August2016_v9",
+      "url": "https://pcawg.xenahubs.net/download/pcawg_donor_clinical_August2016_v9",
+      "bytes": 214649,
+      "sha256": "9bc54b14d16041ca54d1ae01850cd87325fe31c73e173db081cb4a40660c3623",
+      "n_lines": 2835,
+      "header_preview": "icgc_donor_id\tdonor_sex\tdonor_vital_status\tdonor_diagnosis_icd10\tfirst_therapy_type\tfirst_therapy_response\tdonor_age_at_diagnosis\tdonor_survival_time\tdonor_interval_of_last_followup\ttobacco_smoking_hi"
+    },
+    {
+      "filename": "survival_donor",
+      "url": "https://pcawg.xenahubs.net/download/survival_donor",
+      "bytes": 90695,
+      "sha256": "25bf49a6c11817bb4d710e54411a4953da8b3e380f02a1ef6049f10f1d6e9070",
+      "n_lines": 2835,
+      "header_preview": "icgc_donor_id\tdonor_vital_status\tdonor_survival_time\tdonor_interval_of_last_followup\t_EVENT\t_TIME_TO_EVENT"
+    },
+    {
+      "filename": "pcawg_specimen_histology_August2016_v9_donor",
+      "url": "https://pcawg.xenahubs.net/download/pcawg_specimen_histology_August2016_v9_donor",
+      "bytes": 406165,
+      "sha256": "cf7e8296f07fe4d93ceaba6d2d82b1cb77de647244260db54845f960d8b7b6e2",
+      "n_lines": 2835,
+      "header_preview": "icgc_specimen_id\torgan_system\thistology_abbreviation\thistology_tier1\thistology_tier2\thistology_tier3\thistology_tier4\ttumour_histological_code\ttumour_histological_type\ttumour_stage\ttumour_grade\tpercent"
+    },
+    {
+      "filename": "donor_wgs_exclusion_white_gray",
+      "url": "https://pcawg.xenahubs.net/download/donor_wgs_exclusion_white_gray",
+      "bytes": 50898,
+      "sha256": "a8a0d45c1e7ad683c2dfc9763956b8f2bee440006f6cf0c1fa5e89c384612d69",
+      "n_lines": 2835,
+      "header_preview": "icgc_donor_id\tdonor_wgs_exclusion_white_gray"
+    },
+    {
+      "filename": "consensus.20170217.purity.ploidy_donor",
+      "url": "https://pcawg.xenahubs.net/download/consensus.20170217.purity.ploidy_donor",
+      "bytes": 99594,
+      "sha256": "5e7f57382bc9595d98c655629268bcec0b5698e0471956a7caf9e8a8c7f06b49",
+      "n_lines": 2659,
+      "header_preview": "samplename\tpurity\tploidy\tpurity_conf_mad\twgd_status\twgd_uncertain"
+    },
+    {
+      "filename": "pcawg_whitelist_coding_drivers_v1_sep302016.donor.xena",
+      "url": "https://pcawg.xenahubs.net/download/pcawg_whitelist_coding_drivers_v1_sep302016.donor.xena",
+      "bytes": 627649,
+      "sha256": "54a784d96d48a04d64f3b25c008e92131488f6efc2091cc9057528fb2252e542",
+      "n_lines": 10956,
+      "header_preview": "sample\tchr\tstart\tend\treference\talt\tgene\tAmino_Acid_Change\teffect"
+    },
+    {
+      "filename": "pcawg_consensus_1.6.161116.somatic_svs.xena.donor",
+      "url": "https://pcawg.xenahubs.net/download/pcawg_consensus_1.6.161116.somatic_svs.xena.donor",
+      "bytes": 24936826,
+      "sha256": "31495a3fb97473396a9835e008efb6ef0d8f2b461805e698185c1f2d8929792f",
+      "n_lines": 329870,
+      "header_preview": "sample\tchr\tstart\tend\treference\talt\tgene\taltGene\teffect"
+    },
+    {
+      "filename": "pcawg3_fusions_PKU_EBI.gene_centric.donor.xena",
+      "url": "https://pcawg.xenahubs.net/download/pcawg3_fusions_PKU_EBI.gene_centric.donor.xena",
+      "bytes": 11050330,
+      "sha256": "02ddb230883cd829232994c1d9b616291fdbf6d0546fa0617cf797ce9c626a01",
+      "n_lines": 4552,
+      "header_preview": "sample\tDO45145\tDO46984\tDO27334\tDO38423\tDO45141\tDO45143\tDO9042\tDO26719\tDO51967\tDO220509\tDO49728\tDO23735\tDO46366\tDO498\tDO496\tDO26971\tDO46360\tDO37074\tDO45094\tDO51992\tDO45093\tDO22324\tDO17323\tDO22736\tDO146"
+    },
+    {
+      "filename": "gencode.v19.annotation.gene.probemap",
+      "url": "https://pcawg.xenahubs.net/download/gencode.v19.annotation.gene.probemap",
+      "bytes": 3091728,
+      "sha256": "8166abe4eb1860ae97d0ed8c4922259064fae10849244809ea294c8786b9f255",
+      "n_lines": 57821,
+      "header_preview": "#id\tgene\tchrom\tchromStart\tchromEnd\tstrand"
+    },
+    {
+      "filename": "gencode.annotation.gene.probemap",
+      "url": "https://pcawg.xenahubs.net/download/gencode.annotation.gene.probemap",
+      "bytes": 2970065,
+      "sha256": "4067e8e3f18215536aaa40c90e5cff5a677f0d4f4a6fa28110a48cb983dc6fb1",
+      "n_lines": 57821,
+      "header_preview": "#id\tgene\tchrom\tchromStart\tchromEnd\tstrand"
+    },
+    {
+      "filename": "sp_specimen_type",
+      "url": "https://pcawg.xenahubs.net/download/sp_specimen_type",
+      "bytes": 226299,
+      "sha256": "f0ff27c1fd847d9e967caee3d346652cce54852e0b5d594e3006165a83888c2a",
+      "n_lines": 6232,
+      "header_preview": "icgc_specimen_id\tdcc_specimen_type"
+    },
+    {
+      "filename": "pcawg_specimen_histology_August2016_v9",
+      "url": "https://pcawg.xenahubs.net/download/pcawg_specimen_histology_August2016_v9",
+      "bytes": 475691,
+      "sha256": "9f836b68f209d6bf314e20cde05ba42565d35f48623cc28bad42bd6be431dd74",
+      "n_lines": 3206,
+      "header_preview": "icgc_specimen_id\torgan_system\thistology_abbreviation\thistology_tier1\thistology_tier2\thistology_tier3\thistology_tier4\ttumour_histological_code\ttumour_histological_type\ttumour_stage\ttumour_grade\tpercent"
+    },
+    {
+      "filename": "20170119_final_consensus_copynumber_donor",
+      "url": "https://pcawg.xenahubs.net/download/20170119_final_consensus_copynumber_donor",
+      "bytes": 37630191,
+      "sha256": "752900f5530988cc95035193715de0b2e745054cadd70e0775997d9daffb23d8",
+      "n_lines": 969003,
+      "header_preview": "sampleID\tchr\tstart\tend\tvalue\ttotal_cn\tmajor_cn\tminor_cn\tstar"
+    },
+    {
+      "filename": "pcawg_rnaseq_cnmat_donor.tsv",
+      "url": "https://pcawg.xenahubs.net/data/ (dataset=tophat_star_fpkm_uq.v2_aliquot_gl.donor.log, 51 CNMAT+control probes, 1284 samples; full file >350MB)",
+      "source_full_file_url": "https://pcawg.xenahubs.net/download/tophat_star_fpkm_uq.v2_aliquot_gl.donor.log",
+      "bytes": 415885,
+      "sha256": "a0e970eacfad1fadb99c2c074eef62f27da50af767b4db40f1ff9f38a4e1a309",
+      "n_probes": 51,
+      "n_samples": 1284,
+      "missing_gene_symbols": [
+        "EZHIP"
+      ]
+    },
+    {
+      "filename": "pcawg_rnaseq_cnmat_specimen.tsv",
+      "url": "https://pcawg.xenahubs.net/data/ (dataset=tophat_star_fpkm_uq.v2_aliquot_gl.sp.log, 51 CNMAT+control probes, 1521 samples; full file >350MB)",
+      "source_full_file_url": "https://pcawg.xenahubs.net/download/tophat_star_fpkm_uq.v2_aliquot_gl.sp.log",
+      "bytes": 494955,
+      "sha256": "7df7412d606e0efe48488de64b43efc74fd8d79bfadbe673531fc646b0991ffc",
+      "n_probes": 51,
+      "n_samples": 1521,
+      "missing_gene_symbols": [
+        "EZHIP"
+      ]
+    },
+    {
+      "filename": "project_code_sp",
+      "url": "https://pcawg.xenahubs.net/download/project_code_sp",
+      "bytes": 100807,
+      "sha256": "5488328e6b3a15bf3bf7acbc421898ad0b5bc228034313af174cdb051f96a798",
+      "n_lines": 6140,
+      "header_preview": "icgc_specimen_id\tdcc_project_code"
+    }
+  ]
+}

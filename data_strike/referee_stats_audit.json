@@ -1,0 +1,205 @@
+{
+  "pcawg": {
+    "zero_annotated_coding_driver": {
+      "n": 1849,
+      "events": 610,
+      "n_exposed": 283,
+      "HR": 0.9109,
+      "CI95_lo": 0.6178,
+      "CI95_hi": 1.343,
+      "p": 0.63739,
+      "schoenfeld_p_exposure": 0.0538,
+      "schoenfeld_p_min_all_covs": 0.0538,
+      "equiv_within_080_125": false
+    },
+    "structurally_quiet": {
+      "n": 1849,
+      "events": 610,
+      "n_exposed": 187,
+      "HR": 0.717,
+      "CI95_lo": 0.4181,
+      "CI95_hi": 1.2297,
+      "p": 0.22682,
+      "schoenfeld_p_exposure": 0.4682,
+      "schoenfeld_p_min_all_covs": 0.4682,
+      "equiv_within_080_125": false
+    },
+    "ultra_quiet": {
+      "n": 1849,
+      "events": 610,
+      "n_exposed": 140,
+      "HR": 0.5687,
+      "CI95_lo": 0.2985,
+      "CI95_hi": 1.0832,
+      "p": 0.086,
+      "schoenfeld_p_exposure": 0.6575,
+      "schoenfeld_p_min_all_covs": 0.4728,
+      "equiv_within_080_125": false
+    },
+    "within_histology_bh_fdr": [
+      {
+        "histology": "Kidney-RCC",
+        "n": 119,
+        "n_zero": 12,
+        "events": 30,
+        "HR": 2.641,
+        "CI95_lo": 1.048,
+        "CI95_hi": 6.659,
+        "p": 0.03953832881360063,
+        "q_fdr": 0.23722997288160377
+      },
+      {
+        "histology": "Panc-Endocrine",
+        "n": 77,
+        "n_zero": 25,
+        "events": 11,
+        "HR": 0.408,
+        "CI95_lo": 0.113,
+        "CI95_hi": 1.477,
+        "p": 0.172155098306925,
+        "q_fdr": 0.3958748941093269
+      },
+      {
+        "histology": "Lymph-CLL",
+        "n": 87,
+        "n_zero": 31,
+        "events": 29,
+        "HR": 0.613,
+        "CI95_lo": 0.291,
+        "CI95_hi": 1.291,
+        "p": 0.19793744705466346,
+        "q_fdr": 0.3958748941093269
+      },
+      {
+        "histology": "Prost-AdenoCA",
+        "n": 56,
+        "n_zero": 21,
+        "events": 10,
+        "HR": 0.504,
+        "CI95_lo": 0.072,
+        "CI95_hi": 3.543,
+        "p": 0.49105927763444734,
+        "q_fdr": 0.6015115929508638
+      },
+      {
+        "histology": "Liver-HCC",
+        "n": 251,
+        "n_zero": 11,
+        "events": 59,
+        "HR": 0.602,
+        "CI95_lo": 0.137,
+        "CI95_hi": 2.646,
+        "p": 0.5012596607923865,
+        "q_fdr": 0.6015115929508638
+      },
+      {
+        "histology": "CNS-Medullo",
+        "n": 81,
+        "n_zero": 38,
+        "events": 15,
+        "HR": 1.036,
+        "CI95_lo": 0.393,
+        "CI95_hi": 2.727,
+        "p": 0.9433975093618684,
+        "q_fdr": 0.9433975093618684
+      }
+    ],
+    "rnaseq_42gene_audit": {
+      "n_tumors": 1012,
+      "n_zero_coding": 109,
+      "n_genes": 51,
+      "obs_centroid_L2_hist_resid": 0.4341,
+      "obs_centroid_RMS_L2": 0.0608,
+      "boot95_L2": [
+        0.4889,
+        0.8274
+      ],
+      "perm_null_median_L2": 0.3991,
+      "perm_p_within_hist": 0.2834,
+      "cv5_auroc_euclidean_centroid": 0.4525,
+      "cv5_auroc_rbf_kernel": 0.5017
+    }
+  },
+  "xenium_block_audit": {
+    "Rep1": {
+      "intact_dcis_label": "DCIS_2",
+      "dcis_info": {
+        "DCIS_2": {
+          "n_cells": 11683,
+          "frac_within_25um_myo": 0.4806128562869126,
+          "median_q_vor": 3.929878203030461,
+          "median_q_nuc": 3.756544928911357
+        },
+        "DCIS_1": {
+          "n_cells": 12923,
+          "frac_within_25um_myo": 0.4800742861564652,
+          "median_q_vor": 3.924051300141228,
+          "median_q_nuc": 3.731644168569815
+        }
+      },
+      "block_size_um": 150.0,
+      "n_blocks_intact": 235,
+      "n_blocks_invasive": 498,
+      "block_med_q_vor_intact": 3.9332,
+      "block_med_q_vor_invasive": 3.9416,
+      "block_delta_q_vor": 0.0084,
+      "block_boot95_delta_q_vor": [
+        0.0028,
+        0.0148
+      ],
+      "block_cliffs_d_q_vor": 0.1657,
+      "block_mwu_p_q_vor": 0.0002907263204956278,
+      "block_med_q_nuc_intact": 3.7588,
+      "block_med_q_nuc_invasive": 3.7645,
+      "block_delta_q_nuc": 0.0057,
+      "block_boot95_delta_q_nuc": [
+        -0.0043,
+        0.0186
+      ],
+      "block_cliffs_d_q_nuc": 0.0759,
+      "block_mwu_p_q_nuc": 0.09697768772992459,
+      "epithelial_voronoi_mean_z": 5.983,
+      "epithelial_voronoi_frac_z6": 0.398
+    },
+    "Rep2": {
+      "intact_dcis_label": "DCIS_2",
+      "dcis_info": {
+        "DCIS_1": {
+          "n_cells": 7171,
+          "frac_within_25um_myo": 0.4967229117277925,
+          "median_q_vor": 3.942891100085731,
+          "median_q_nuc": 3.7910846187592226
+        },
+        "DCIS_2": {
+          "n_cells": 10024,
+          "frac_within_25um_myo": 0.5003990422984836,
+          "median_q_vor": 3.92383486883437,
+          "median_q_nuc": 3.7343693375804703
+        }
+      },
+      "block_size_um": 150.0,
+      "n_blocks_intact": 152,
+      "n_blocks_invasive": 252,
+      "block_med_q_vor_intact": 3.9229,
+      "block_med_q_vor_invasive": 3.9395,
+      "block_delta_q_vor": 0.0166,
+      "block_boot95_delta_q_vor": [
+        0.0099,
+        0.0246
+      ],
+      "block_cliffs_d_q_vor": 0.3181,
+      "block_mwu_p_q_vor": 8.395384857806682e-08,
+      "block_med_q_nuc_intact": 3.7256,
+      "block_med_q_nuc_invasive": 3.7757,
+      "block_delta_q_nuc": 0.0501,
+      "block_boot95_delta_q_nuc": [
+        0.0408,
+        0.0618
+      ],
+      "block_cliffs_d_q_nuc": 0.5593,
+      "block_mwu_p_q_nuc": 4.47335343351196e-21,
+      "epithelial_voronoi_mean_z": 5.981,
+      "epithelial_voronoi_frac_z6": 0.395
+    }
+  }
+}

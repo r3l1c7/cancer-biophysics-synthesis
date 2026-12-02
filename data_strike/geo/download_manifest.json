@@ -1,0 +1,122 @@
+{
+  "GSE222193_RNA_Seq_normalized_counts.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_RNA_Seq_normalized_counts.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_RNA_Seq_normalized_counts.txt.gz",
+    "bytes": 1711394,
+    "sha256": "80dafe5cc780c074e56678332963f1b57f0daf0ebd1ca54c068e2877172c45e8"
+  },
+  "GSE222193_ATAC_Seq_normalized_counts.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_ATAC_Seq_normalized_counts.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_ATAC_Seq_normalized_counts.txt.gz",
+    "bytes": 537709,
+    "sha256": "8151eabb3935c52118abb43498f360c469c5db228a00b65e38f6ce257f188d87"
+  },
+  "GSE222193_RNA_Seq_rescue_normalized_counts.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_RNA_Seq_rescue_normalized_counts.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_RNA_Seq_rescue_normalized_counts.txt.gz",
+    "bytes": 1411640,
+    "sha256": "d241452dd01dd9794458c2de139041e593a6fce608d2e160e5eee64e963dac2a"
+  },
+  "GSE222193_ATAC_Seq_rescue_normalized_counts.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_ATAC_Seq_rescue_normalized_counts.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_ATAC_Seq_rescue_normalized_counts.txt.gz",
+    "bytes": 1141429,
+    "sha256": "2360e06bc321f2c279defcc526b76c3588ab16c2adfc39af5a118d7f3503fc79"
+  },
+  "GSE222193_ChIP_PH_Control_no_ph-KD_confident_peaks.narrowPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_ChIP_PH_Control_no_ph-KD_confident_peaks.narrowPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_ChIP_PH_Control_no_ph-KD_confident_peaks.narrowPeak.gz",
+    "bytes": 68039,
+    "sha256": "11e5ffac8d396b173f42f318346c68a3624212f8473bf2d4d4312a71d9ca443a"
+  },
+  "GSE222193_ChIP_PH_Transient_ph-KD_D11_AEL_confident_peaks.narrowPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_ChIP_PH_Transient_ph-KD_D11_AEL_confident_peaks.narrowPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_ChIP_PH_Transient_ph-KD_D11_AEL_confident_peaks.narrowPeak.gz",
+    "bytes": 81686,
+    "sha256": "9f33ce15f6d068a6d60517363f24f8dc77289ff5574d40e88f11178e3e1400a8"
+  },
+  "GSE222193_ChIP_PH_Constant_ph-KD_confident_peaks.narrowPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_ChIP_PH_Constant_ph-KD_confident_peaks.narrowPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_ChIP_PH_Constant_ph-KD_confident_peaks.narrowPeak.gz",
+    "bytes": 2272,
+    "sha256": "1a9faf00e55acffed6179c25e6756c8750a18b107db6c608c3d4dcf1071d417a"
+  },
+  "GSE222193_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/matrix/GSE222193_series_matrix.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_series_matrix.txt.gz",
+    "bytes": 12861,
+    "sha256": "6d075c4111619d99e1392dcecfcb0996bfc667516a8300912aa5cc45ee060adb"
+  },
+  "GSE124839_EZHIP_deGenes_2x.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE124nnn/GSE124839/suppl/GSE124839_EZHIP_deGenes_2x.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE124839_EZHIP_deGenes_2x.txt.gz",
+    "bytes": 51273,
+    "sha256": "08eb81d9e68b82e7459a1dc87dc9159747e7d13875dbb70977603f4661b2f340"
+  },
+  "GSE124839_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE124nnn/GSE124839/matrix/GSE124839_series_matrix.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE124839_series_matrix.txt.gz",
+    "bytes": 2115,
+    "sha256": "528bd6ca727c8893dc6f0361771f36815261192ad06db8b1cf39b290a6046046"
+  },
+  "GSE222193_CUTandRUN_H2AK118Ub_Constant_ph-KD_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H2AK118Ub_Constant_ph-KD_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H2AK118Ub_Constant_ph-KD_confident_peaks.broadPeak.gz",
+    "bytes": 1356,
+    "sha256": "40c4bad4d6a484c964b44d0908238f64b4031f59faf664e710c908f3fe122aaa"
+  },
+  "GSE222193_CUTandRUN_H2AK118Ub_Control_no_ph-KD_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H2AK118Ub_Control_no_ph-KD_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H2AK118Ub_Control_no_ph-KD_confident_peaks.broadPeak.gz",
+    "bytes": 19232,
+    "sha256": "99aa9f78a8cc4a035bcf3fbdc01930f06901140f962bcf3bcd7e5ec0ac1906eb"
+  },
+  "GSE222193_CUTandRUN_H2AK118Ub_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H2AK118Ub_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H2AK118Ub_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz",
+    "bytes": 6107,
+    "sha256": "be8f34626276b422f5c222167a8c222ea4dfdf02407ceefc12b245a75f9d05d4"
+  },
+  "GSE222193_CUTandRUN_H3K27me3_Constant_ph-KD_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H3K27me3_Constant_ph-KD_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H3K27me3_Constant_ph-KD_confident_peaks.broadPeak.gz",
+    "bytes": 4550,
+    "sha256": "0d348afbb4f5c916a99ab27c1f7235dc6aa30b38483f33d0895365a4ca481bba"
+  },
+  "GSE222193_CUTandRUN_H3K27me3_Control_no_ph-KD_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H3K27me3_Control_no_ph-KD_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H3K27me3_Control_no_ph-KD_confident_peaks.broadPeak.gz",
+    "bytes": 7673,
+    "sha256": "12555b95bc9cda575a8305b593fea378019c85e08dbf22775b8ddd4bf234fdd7"
+  },
+  "GSE222193_CUTandRUN_H3K27me3_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE222nnn/GSE222193/suppl/GSE222193_CUTandRUN_H3K27me3_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE222193_CUTandRUN_H3K27me3_Transient_ph-KD_D11_AEL_confident_peaks.broadPeak.gz",
+    "bytes": 5869,
+    "sha256": "b92f0633b907b87765358ec5420211e3100592b2b08d3486a3ee389d9d046fc5"
+  },
+  "GSE118954_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE118nnn/GSE118954/matrix/GSE118954_series_matrix.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE118954_series_matrix.txt.gz",
+    "bytes": 7213,
+    "sha256": "3797d8805d41786d697131590f6634a13f5a9a4cd8a837a43ccf4d469061a687"
+  },
+  "filelist.txt": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE89nnn/GSE89452/suppl/filelist.txt",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\filelist.txt",
+    "bytes": 4863,
+    "sha256": "e3e92106d0c7bc8b6aea41a5e0d8fab8fdd5e02bc07c84d5c4a7a85e6a99133b"
+  },
+  "GSE89452-GPL11154_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE89nnn/GSE89452/matrix/GSE89452-GPL11154_series_matrix.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE89452-GPL11154_series_matrix.txt.gz",
+    "bytes": 3615,
+    "sha256": "cedaf7ca3009ca71f4a68f9137ecf48d2ebc763fe03ca23da17bae234bc348b2"
+  },
+  "GSE89452-GPL16791_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE89nnn/GSE89452/matrix/GSE89452-GPL16791_series_matrix.txt.gz",
+    "local_path": "C:\\Users\\brent\\.gemini\\antigravity\\scratch\\cancer-biophysics-synthesis\\data_strike\\geo\\GSE89452-GPL16791_series_matrix.txt.gz",
+    "bytes": 2158,
+    "sha256": "d940456354c8574b12394c8e7266f3a2c691d476ba9012d1c7cde8c3361c90eb"
+  }
+}
